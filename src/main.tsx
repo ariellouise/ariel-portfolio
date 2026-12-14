@@ -5,28 +5,29 @@ import { projects, type Project } from './data/projects';
 import Testimonials from './components/Testimonials';
 import myFoodFitsMockup from './assets/my-food-fits.webp';
 import butterNotesMockup from './assets/butternotes.webp';
+import copperCityMockup from './assets/copper-city.webp';
 
 const SHOW_TESTIMONIALS = false;
 import './styles/main.css';
 
 type Filter = 'all' | Project['category'];
 const filters: { label:string; value:Filter }[] = [{label:'All work',value:'all'},{label:'Apps & products',value:'product'},{label:'Web design',value:'web'},{label:'Creative',value:'creative'}];
+const projectMockups: Record<string, { src: string; alt: string }> = {
+  food: { src: myFoodFitsMockup, alt: 'My Food Fits recipe discovery and recipe detail screens' },
+  butternotes: { src: butterNotesMockup, alt: 'ButterNotes branding, baking dashboard, and recipe detail screens' },
+  copper: { src: copperCityMockup, alt: 'Copper City Landscaping logo, mobile homepage, and instant estimate form' }
+};
+
 function ProjectVisual({visual}:{visual:string}) {
- if (visual === 'food' || visual === 'butternotes') {
-   const isFood = visual === 'food';
+ const mockup = projectMockups[visual];
+ if (mockup) {
    return (
      <div className="visual visual-mockup">
-       <img
-         src={isFood ? myFoodFitsMockup : butterNotesMockup}
-         alt={isFood ? 'My Food Fits recipe discovery and recipe detail screens' : 'ButterNotes branding, baking dashboard, and recipe detail screens'}
-         loading="lazy"
-         decoding="async"
-       />
+       <img src={mockup.src} alt={mockup.alt} loading="lazy" decoding="async" />
      </div>
    );
  }
  if(visual==='ledger') return <div className="visual visual-ledger"><div className="mock-ledger"><small>SERVICE LEDGER / OVERVIEW</small><div className="metric-row"><div><small>Inventory items</small><b>248</b></div><div><small>Alerts</small><b>04</b></div></div><div className="bars">{[32,65,48,85,57,72,43].map((h,i)=><i key={i} style={{height:`${h}%`}}/>)}</div></div></div>;
- if(visual==='copper') return <div className="visual visual-copper"><div className="mock-copper"><div className="mock-copper-top"><strong>COPPER CITY</strong><small>TEXT JIM ↗</small></div><h3>RELIABLE.<br/>LOCAL. <em>READY.</em></h3><span>GET AN ESTIMATE</span></div></div>;
  return <div className="visual visual-cycle"><div className="cycle-machine"><span>FINAL CYCLE</span><small>THE NIGHT SHIFT NEVER ENDS</small></div></div>;
 }
 function App(){
