@@ -331,3 +331,13 @@
   height: 100%;
   object-fit: contain;
 }
+
+/* Copper City demo: an additional action beside the existing project details. */
+.project-card-demo{display:flex;flex-direction:column;min-width:0}
+.project-card-details{display:block;width:100%;text-align:left;background:transparent;border:0;color:inherit;padding:0}
+.project-card-details:focus-visible{outline-offset:-4px}
+.project-demo-actions{padding:0 26px 24px;display:flex;align-items:center;gap:15px;flex-wrap:wrap;margin-top:auto}
+.project-case-link{display:inline-flex;align-items:center;gap:6px;color:#b5f36b;font-size:12px;font-weight:700}
+.project-case-link:hover{text-decoration:underline}
+.modal-demo-actions{display:flex;align-items:center;flex-wrap:wrap;gap:14px;margin-top:24px}
+@media(max-width:420px){.project-demo-actions{padding-inline:20px;align-items:stretch}.project-demo-actions .btn{width:100%}.modal-demo-actions .btn{width:100%}}

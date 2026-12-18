@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0b0d10">
+<meta name="description" content="An interactive case study by Ariel Louise Designs: a custom WordPress virtual assistant for Copper City Landscaping.">
+<title>Meet the Girls | Copper City case study — Ariel Louise Designs</title>
+<link rel="stylesheet" href="case-study.css">
+</head>
+<body>
+<header class="header"><div class="wrap header-inner"><a class="brand" href="/#work">AB<span>.</span><small>ARIEL LOUISE DESIGNS</small></a><a class="back" href="/#work">← Back to work</a></div></header>
+<main class="wrap">
+  <div class="intro">
+    <p class="kicker">CLIENT WORK · CUSTOM WORDPRESS PLUGIN</p>
+    <h1>Meet the Girls<span>.</span></h1>
+    <p class="intro-copy">A conversational virtual assistant built for Copper City Landscaping to explain seasonal snow blowing, guide potential customers through route eligibility, and help them take the next step.</p>
+    <div class="tags"><span>WordPress / PHP</span><span>JavaScript</span><span>Conversational UX</span><span>Hybrid AI architecture</span></div>
+  </div>
+  <section class="demo-layout" aria-labelledby="demo-title">
+    <div class="demo-info">
+      <p class="kicker">INTERACTIVE CASE STUDY</p>
+      <h2 id="demo-title">Meet Cheeto, Cheech and Chong.</h2>
+      <p>The three tractor personalities turn a practical service FAQ into a guided conversation. Try the actual preloaded questions, enter a sample street or town, and explore the route illustrations.</p>
+      <div class="try-list" aria-label="Example prompts">
+        <h3>Try these questions</h3>
+        <ul>
+          <li>Which tractor serves Potter Road?</li>
+          <li>Show all tractor routes.</li>
+          <li>Can I still sign up?</li>
+          <li>I'm worried about the price.</li>
+        </ul>
+      </div>
+      <p class="notice"><strong>Demo mode.</strong> This is an isolated, local-response adaptation of the production assistant, which supports optional AI-powered fallback. No AI calls, real estimates, contact submissions, personal details, or conversation storage. Route illustrations are general guides, not live coverage or current availability.</p>
+      <a href="#case-study" class="text-link">Read the technical case study ↓</a>
+    </div>
+    <div class="demo-frame"><iframe title="Interactive Meet the Girls virtual assistant demonstration" src="chat.html" sandbox="allow-scripts" referrerpolicy="no-referrer"></iframe></div>
+  </section>
+  <section class="case-study" id="case-study" aria-labelledby="case-title">
+    <p class="kicker">THE CASE STUDY</p>
+    <h2 id="case-title">Turning service questions into a guided next step<span>.</span></h2>
+    <div class="case-grid">
+      <article><h3>The business problem</h3><p>A seasonal service business needs to explain its coverage, contract terms, snowfall threshold, and pricing process. A generic chat widget can make those answers feel impersonal, and unqualified inquiries can create more work for a small team.</p></article>
+      <article><h3>The solution</h3><p>A custom WordPress plugin uses three branded tractor characters, curated replies, natural-language matching, and contextual follow-up choices. A route check helps visitors find an appropriate next step without promising exact driveway eligibility.</p></article>
+      <article><h3>Hybrid AI, not open-ended generation</h3><p>Known questions resolve locally first. For unfamiliar wording, the production plugin supports an optional Cloudflare Workers AI classification request. It accepts only approved intent IDs and renders vetted business replies, rather than presenting unrestricted model-generated policy. An uncertain or failed classification falls back to the guided menu.</p></article>
+      <article><h3>Cost and abuse controls</h3><p>The production code includes an atomic cap of 40 AI attempts per UTC day, a five-attempt daily browser allowance with network fallback, a 15-second network cooldown, and seven-day caching of approved intent IDs keyed by hashed questions. Cache hits bypass counters. The provider's free-plan quota remains the cost guard; these controls do not guarantee protection from abuse.</p></article>
+      <article><h3>Conversational UX &amp; lead conversion</h3><p>Cheeto is the experienced mother, Cheech the eager teammate, and Chong the confident Devil Child. Relevant follow-ups preserve the selected tractor's voice. The flow answers objections and gates the estimator handoff on general area checks and expressed pricing or booking interest; existing-account questions have a separate contact path.</p></article>
+      <article><h3>Responsive &amp; privacy-conscious development</h3><p>Scoped styles, mobile-friendly controls, expandable route illustrations, keyboard input, and a reset action support everyday use. The WordPress implementation keeps its optional provider credentials server-side and discourages sensitive information. This demo omits the server integration and persistent memory entirely.</p></article>
+    </div>
+    <div class="outcome"><h3>Demonstrated capabilities</h3><p>Custom plugin and responsive UI development, deterministic intent routing, bounded optional AI integration, context-aware lead qualification, and client-specific brand storytelling. This case study documents implemented functionality, not measured conversion or performance results.</p></div>
+    <div class="conversion"><div><p class="kicker">CUSTOM DEVELOPMENT</p><h2>Could your business use an assistant like this?</h2><p>Let's discuss a custom website, WordPress plugin, guided customer workflow, or cost-conscious AI integration.</p></div><a class="button" href="/#contact">Connect with Ariel ↗</a></div>
+  </section>
+</main>
+<footer class="wrap footer"><span>Ariel Louise Designs</span><a href="/#work">Explore more projects →</a></footer>
+</body>
+</html>
