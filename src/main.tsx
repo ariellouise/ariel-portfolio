@@ -15,9 +15,9 @@ import './styles/main.css';
 type Filter = 'all' | Project['category'];
 const filters: { label:string; value:Filter }[] = [{label:'All work',value:'all'},{label:'Websites & E-commerce',value:'web'},{label:'Custom Development & AI',value:'custom'},{label:'Applications & Digital Products',value:'product'}];
 const projectMockups: Record<string, { src: string; alt: string }> = {
-  tidy: {src: '/demos/tidy-edit/home.webp', alt:'The Tidy Edit branding, residential photography and quote calculator concept'},
-  crumb: {src: '/demos/sunday-crumb/bakery.webp', alt:'Sunday Crumb artisan bakery branding, product menu and custom order builder'},
-  field: {src: '/demos/form-field/studio.webp', alt:'Form & Field editorial agency website and identity project showcase'},
+  tidy: {src: '/demos/tidy-edit/cleaning-showcase.webp', alt:'The Tidy Edit branding, residential photography and quote calculator concept'},
+  crumb: {src: '/demos/sunday-crumb/cookie-box.webp', alt:'Sunday Crumb artisan bakery branding, product menu and custom order builder'},
+  field: {src: '/demos/form-field/studio.webp', alt:'Form & Field white-label development component with multiple client brands'},
   food: { src: myFoodFitsMockup, alt: 'My Food Fits recipe discovery and recipe detail screens' },
   butternotes: { src: butterNotesMockup, alt: 'ButterNotes branding, baking dashboard, and recipe detail screens' },
   copper: { src: copperCityMockup, alt: 'Copper City Landscaping logo, mobile homepage, and instant estimate form' },
@@ -29,18 +29,19 @@ function ProjectVisual({visual,mockup}:{visual:string;mockup:{src:string;alt:str
  return <div className="visual visual-mockup concept-visual"><div className={`concept-board concept-board-${visual}`} role="img" aria-label={mockup.alt}>
  {visual==='tidy'&&<div className="tidy-composition" aria-hidden="true">
    <img className="board-photo" src={mockup.src} alt="" loading="lazy"/>
-   <div className="tidy-brand"><div className="tidy-wordmark">the tidy<span>.</span><br/><i>edit</i></div><p>RESIDENTIAL CLEANING</p><h4>Come home<br/>to <i>calm.</i></h4><span className="tidy-rule"/><small>Thoughtful cleaning.<br/>Transparent estimates.</small></div>
-   <div className="tidy-estimate"><b>Build your clean</b><div className="tidy-segments"><span>Routine</span><span>Deep</span></div><div className="tidy-rooms"><span>2 bedrooms</span><span>2 bathrooms</span></div><div className="tidy-option">One-time visit · no extras</div><div className="tidy-price"><small>Estimated per visit</small><strong>$155</strong></div><div className="board-action">Review estimate ↗</div></div>
+   <div className="tidy-brand"><div className="tidy-wordmark">the tidy<span>.</span> <i>edit</i></div><h4>Residential<br/>cleaning.</h4><small>Routine &amp; deep cleaning<br/>Instant service estimates</small><div className="tidy-price-feature"><div><b>BUILD YOUR CLEAN</b><span>2 bedrooms · 2 baths</span></div><strong>$155</strong></div></div>
  </div>}
  {visual==='crumb'&&<div className="crumb-composition" aria-hidden="true">
    <img className="board-photo" src={mockup.src} alt="" loading="lazy"/>
-   <div className="crumb-title"><strong>sunday<br/><i>crumb.</i></strong><small>ARTISAN BAKE SHOP</small><p>Good things come in crumbs.</p></div>
-   <div className="crumb-menu"><div className="crumb-menu-heading"><b>The bake shop.</b><span>MENU &amp; CUSTOM ORDERS</span></div><div className="crumb-menu-items"><div><span>Country sourdough</span><b>$12</b></div><div><span>Butter croissant</span><b>$4.50</b></div><div><span>Chocolate chunk</span><b>$3.50</b></div></div><div className="crumb-order"><div><small>BUILD YOUR OWN</small><strong>Custom cookie box</strong><span>12 pieces · Chocolate chunk</span></div><b>$36</b></div></div>
+   <div className="crumb-label"><strong>sunday <i>crumb.</i></strong><span>ARTISAN BAKERY</span></div>
+   <div className="crumb-ticket"><strong>Custom cookie box</strong><span>12 chocolate chunk cookies</span><b>$36.00 <small>↗</small></b></div>
+   <div className="crumb-features"><span>Shop the bake menu</span><span>Build a custom box</span><span>Review your basket</span></div>
  </div>}
  {visual==='field'&&<div className="field-composition" aria-hidden="true">
-   <div className="field-top"><b>FORM<span>&amp;</span>FIELD.</b><span>INDEPENDENT CREATIVE STUDIO</span></div>
-   <div className="field-art"><img className="board-photo" src={mockup.src} alt="" loading="lazy"/><div className="field-headline">Clarity.<br/>Craft.<br/><i>Character.</i></div></div>
-   <div className="field-footer"><div className="field-caption"><b>Selected work.</b><span>Identity / Digital / Editorial</span></div><div className="field-block field-blue">STILL<br/>WELL</div><div className="field-block field-orange">COMMON<br/>GROUND</div><div className="field-block field-olive">OPEN<br/>HOUSE</div></div>
+   <div className="field-title"><b>FORM<span>&amp;</span>FIELD.</b><small>WHITE-LABEL DEVELOPMENT</small><h4>Your design.<br/>Our build.<br/><i>Your client.</i></h4><p>Reusable code. Brand-specific experiences.</p></div>
+   <div className="field-lab"><div className="field-lab-heading"><b>One component. Three client brands.</b><span>LIVE REBRANDING</span></div>
+   <div className="field-variants"><div className="variant v-tidy"><b>the tidy edit.</b><strong>Come home<br/>to calm.</strong><span>2 bedrooms · 2 baths</span><div><b>$155</b><small>Review ↗</small></div></div><div className="variant v-bright"><b>BRIGHTSIDE<br/>HOME</b><strong>Clean space.<br/>Good mood.</strong><span>2 bedrooms · 2 baths</span><div><b>$155</b><small>Review ↗</small></div></div><div className="variant v-harbor"><b>Harbor House</b><strong>A clean you<br/>can count on.</strong><span>2 bedrooms · 2 baths</span><div><b>$155</b><small>Review ↗</small></div></div></div>
+   <div className="field-handoff"><b>Agency handoff</b><span>Scope · Checklist · Export</span></div></div>
  </div>}
  </div></div>;
 }
