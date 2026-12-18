@@ -30,11 +30,11 @@ function ProjectVisual({visual,mockup}:{visual:string;mockup:{src:string;alt:str
  {visual==='tidy'&&<div className="tidy-composition" aria-hidden="true">
    <img className="board-photo" src={mockup.src} alt="" loading="lazy"/>
    <div className="tidy-brand"><div className="tidy-wordmark">the tidy<span>.</span><br/><i>edit</i></div><p>RESIDENTIAL CLEANING</p><h4>Come home<br/>to <i>calm.</i></h4><span className="tidy-rule"/><small>Thoughtful cleaning.<br/>Transparent estimates.</small></div>
-   <div className="tidy-estimate"><b>Build your clean</b><div className="tidy-segments"><span>Routine</span><span>Deep</span></div><div className="tidy-rooms"><span>2 bedrooms</span><span>2 bathrooms</span></div><div className="tidy-option">✓ &nbsp; Recurring visits</div><div className="tidy-price"><small>Estimated per visit</small><strong>$155</strong></div><div className="board-action">Review estimate ↗</div></div>
+   <div className="tidy-estimate"><b>Build your clean</b><div className="tidy-segments"><span>Routine</span><span>Deep</span></div><div className="tidy-rooms"><span>2 bedrooms</span><span>2 bathrooms</span></div><div className="tidy-option">One-time visit · no extras</div><div className="tidy-price"><small>Estimated per visit</small><strong>$155</strong></div><div className="board-action">Review estimate ↗</div></div>
  </div>}
  {visual==='crumb'&&<div className="crumb-composition" aria-hidden="true">
    <img className="board-photo" src={mockup.src} alt="" loading="lazy"/>
-   <div className="crumb-title"><strong>sunday<br/><i>crumb.</i></strong><small>ARTISAN BAKE SHOP</small><p>Good things come<br/>in crumbs.</p></div>
+   <div className="crumb-title"><strong>sunday<br/><i>crumb.</i></strong><small>ARTISAN BAKE SHOP</small><p>Good things come in crumbs.</p></div>
    <div className="crumb-menu"><div className="crumb-menu-heading"><b>The bake shop.</b><span>MENU &amp; CUSTOM ORDERS</span></div><div className="crumb-menu-items"><div><span>Country sourdough</span><b>$12</b></div><div><span>Butter croissant</span><b>$4.50</b></div><div><span>Chocolate chunk</span><b>$3.50</b></div></div><div className="crumb-order"><div><small>BUILD YOUR OWN</small><strong>Custom cookie box</strong><span>12 pieces · Chocolate chunk</span></div><b>$36</b></div></div>
  </div>}
  {visual==='field'&&<div className="field-composition" aria-hidden="true">
