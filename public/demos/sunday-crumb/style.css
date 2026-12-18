@@ -20,3 +20,31 @@ h1,h2{font-weight:850;letter-spacing:-.07em;line-height:.96}h1 em,h2 em{font-fam
 @media(max-width:1000px){.hero{min-height:0;padding:20px 5% 45px}.hero-copy{padding:25px 0}.hero-art{min-height:390px}.hero h1{font-size:clamp(54px,8.5vw,98px)}.section{padding:65px 5%}.products{gap:25px 18px}.box-section{padding:65px 5%;gap:5%}.hand-note{right:-2%;top:0}.product h3{font-size:20px}}
 @media(max-width:700px){.site-header{padding:18px 5%;gap:13px}.site-header nav{justify-content:center;gap:24px;font-size:13px}.wordmark{font-size:29px}.hero{display:flex;flex-direction:column;padding:24px 5% 35px;gap:0}.hero-copy{padding:12px 0 0;align-self:stretch;text-align:center}.hero h1{font-size:clamp(57px,13vw,85px)}.hero-copy>p:not(.eyebrow){margin:21px auto;font-size:17px}.hero-actions{justify-content:center;gap:17px}.button{padding:14px 22px}.hero-art{min-height:0;align-self:stretch;max-height:390px;margin-top:16px}.cookie-stack{width:min(92%,360px)}.hand-note{top:4%;right:3%;font-size:24px}.section{padding:50px 5%}.filters{gap:6px}.filters button{font-size:12px;padding:9px 13px}.products{gap:25px 14px}.product h3{font-size:18px}.product-art{border-radius:10px}.product-bottom button{padding:8px 11px;font-size:12px}.product-copy p{font-size:13px}.box-section{padding:55px 5%;gap:30px}.box-builder{transform:none;box-shadow:0 10px 25px #a42c5820}.box-body{padding:16px}.quiz{grid-template-columns:1fr;gap:22px}.about{padding:60px 5%}.about h2{font-size:48px}.ticker span{font-size:17px}.slot{font-size:11px}.concept{font-size:10px}}
 @media(prefers-reduced-motion:reduce){.cookie-stack{transform:none!important}.fly-treat{display:none}.box-builder.complete,.bag-button.bounce{animation:none!important}}
+
+/* Consistent photographic treatment for every product, including builder previews. */
+.hero-art .cookie-stack{width:min(100%,660px);aspect-ratio:auto;filter:none;position:relative;display:grid;place-items:center}
+.hero-art .cookie-stack img{width:100%;height:auto;max-height:none;aspect-ratio:auto;object-fit:contain;border:0;display:block}
+.hero-art .hand-note{top:6%;right:0}
+.product-art{aspect-ratio:1.18;display:grid;place-items:center;background:#fff3f7;border-radius:18px;padding:12px}
+.product:nth-child(3n+2) .product-art{background:#fff7df}
+.product:nth-child(3n) .product-art{background:#fff0f1}
+.treat-photo{display:block;width:100%;aspect-ratio:1;background-image:url(treat-products.webp);background-size:400% 200%;background-repeat:no-repeat;background-position:0% 0%;transition:transform .25s ease;flex-shrink:0}
+.treat-photo[data-treat=chunk]{background-position:0% 0%}
+.treat-photo[data-treat=croissant]{background-position:33.333333% 0%}
+.treat-photo[data-treat=bun]{background-position:66.666667% 0%}
+.treat-photo[data-treat=sourdough]{background-position:100% 0%}
+.treat-photo[data-treat=double]{background-position:0% 100%}
+.treat-photo[data-treat=birthday]{background-position:33.333333% 100%}
+.treat-photo[data-treat=shortbread]{background-position:66.666667% 100%}
+.product-art .treat-photo{width:86%;max-height:100%;filter:drop-shadow(0 6px 5px #6c3b2320)}
+.product:hover .treat-photo{transform:scale(1.045) rotate(-2deg)}
+.product-badge{z-index:1}
+.slots{gap:12px}
+.slot{aspect-ratio:1.06;border-radius:16px}
+.slot.filled,.slot.filled:nth-child(2n){background:#fff8fa;box-shadow:none;border:1px solid #f3dce5;color:var(--ink);display:flex;flex-direction:column;align-items:center;justify-content:center;padding:5px 7px 10px;gap:4px;position:relative;overflow:visible}
+.slot.filled .treat-photo{width:74%;max-width:114px;filter:drop-shadow(0 3px 4px #6c3b2319)}
+.slot-name{font-size:11px;line-height:1.2;font-weight:800;text-align:center}
+.slot-remove{position:absolute;right:6px;top:5px;display:grid;place-items:center;border-radius:50%;background:#fff;color:var(--cherry);width:23px;height:23px;font-size:17px;line-height:1;box-shadow:0 1px 4px #4c233b13}
+.slot.filled:hover{border-color:#b72955;background:#fff0f5}
+@media(max-width:700px){.hero-art .cookie-stack{width:min(100%,420px)}.hero-art .hand-note{top:0;right:3%;font-size:20px}.hero-art{padding-top:32px}.product-art{padding:8px;border-radius:12px}.slot-name{font-size:10px}.slot-remove{width:19px;height:19px;font-size:14px}.slots{gap:7px}.slot.filled .treat-photo{width:78%}}
+@media(prefers-reduced-motion:reduce){.product:hover .treat-photo{transform:none}}
