@@ -5,3 +5,13 @@
 @media(max-width:420px){.wrap{padding-inline:14px}.header-inner{padding-block:15px}.brand small{font-size:8px;letter-spacing:.5px;margin-left:6px}.back{font-size:11px}.demo-layout{padding:10px}.demo-info{padding:7px}.demo-info h2{font-size:29px}.intro-copy{font-size:15px}.demo-frame{border-radius:15px}.case-grid article,.outcome,.conversion{padding:20px}.footer{flex-wrap:wrap}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 @media(max-width:830px){.demo-frame{grid-row:1}.demo-info{grid-row:2}}
+
+/* Keep the working assistant within the initial desktop viewport. On narrow
+   screens the intro, chat and supporting detail stack in that order. */
+.demo-layout{margin-top:32px;align-items:start}
+.demo-layout .intro{padding:0;margin:0}
+.demo-layout h1{font-size:clamp(43px,5.2vw,68px)}
+.demo-layout .intro-copy{font-size:16px;margin:18px 0}
+.demo-info{padding-block:8px}
+.demo-frame{scroll-margin-top:12px}
+@media(max-width:830px){.demo-layout{margin-top:18px}.demo-info{display:contents}.demo-layout .intro{grid-row:1;padding:8px 4px 0}.demo-frame{grid-row:2}.demo-details{grid-row:3;padding:0 4px 8px}.demo-frame iframe{height:min(690px,calc(100svh - 30px));min-height:440px}.demo-layout h1{font-size:clamp(36px,8.8vw,52px)}}
