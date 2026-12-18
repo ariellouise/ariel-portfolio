@@ -42,6 +42,12 @@ test('demo has no network, storage, analytics, or production inquiry targets',()
  assert.doesNotMatch(source,/\bfetch\s*\(|localStorage|sessionStorage|XMLHttpRequest|analyticsEnabled|config\.endpoint|mailto:|https?:\/\//);
  assert.match(read('chat.html'),/connect-src 'none'/);
  assert.match(read('chat.html'),/form-action 'none'/);
- assert.match(read('index.html'),/sandbox="allow-scripts"/);
+ assert.match(read('index.html'),/connect-src 'none'/);
+ assert.match(read('index.html'),/form-action 'none'/);
+ assert.match(read('index.html'),/frame-src 'none'/);
+ assert.match(read('index.html'),/data-ccl-chat data-open="true" data-standalone="true"/);
+ assert.match(read('index.html'),/data-ccl-loading/);
+ assert.doesNotMatch(read('index.html'),/<iframe\b/);
+ assert.equal((read('index.html').match(/data-demo-question=/g)||[]).length,4);
  assert.doesNotMatch(read('index.html'),/allow-same-origin|allow-forms|allow-popups/);
 });

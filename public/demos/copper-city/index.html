@@ -6,7 +6,11 @@
 <meta name="theme-color" content="#0b0d10">
 <meta name="description" content="An interactive case study by Ariel Louise Designs: a custom WordPress virtual assistant for Copper City Landscaping.">
 <title>Meet the Girls | Copper City case study — Ariel Louise Designs</title>
-<link rel="stylesheet" href="case-study.css">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'none'; form-action 'none'; base-uri 'none'; object-src 'none'; frame-src 'none'">
+<link rel="stylesheet" href="/demos/copper-city/assistant.css">
+<link rel="stylesheet" href="/demos/copper-city/case-study.css">
+<script src="/demos/copper-city/config.js" defer></script>
+<script src="/demos/copper-city/assistant.js" defer></script>
 </head>
 <body>
 <header class="header"><div class="wrap header-inner"><a class="brand" href="/#work">AB<span>.</span><small>ARIEL LOUISE DESIGNS</small></a><a class="back" href="/#work">← Back to work</a></div></header>
@@ -23,17 +27,24 @@
         <div class="try-list" aria-label="Example prompts">
           <h3>Try these questions</h3>
           <ul>
-            <li>Which tractor serves Potter Road?</li>
-            <li>Show all tractor routes.</li>
-            <li>Can I still sign up?</li>
-            <li>I'm worried about the price.</li>
+            <li><button class="example-prompt" type="button" data-demo-question="Which tractor serves Potter Road?" disabled>Which tractor serves Potter Road?</button></li>
+            <li><button class="example-prompt" type="button" data-demo-question="Show all tractor routes." disabled>Show all tractor routes.</button></li>
+            <li><button class="example-prompt" type="button" data-demo-question="Can I still sign up?" disabled>Can I still sign up?</button></li>
+            <li><button class="example-prompt" type="button" data-demo-question="I'm worried about the price." disabled>I'm worried about the price.</button></li>
           </ul>
         </div>
         <p class="notice"><strong>Demo mode.</strong> This is an isolated, local-response adaptation of the production assistant, which supports optional AI-powered fallback. No AI calls, real estimates, contact submissions, personal details, or conversation storage. Route illustrations are general guides, not live coverage or current availability.</p>
         <a href="#case-study" class="text-link">Read the technical case study ↓</a>
       </div>
     </div>
-    <div class="demo-frame" id="try-demo"><iframe title="Interactive Meet the Girls virtual assistant demonstration" src="chat.html" sandbox="allow-scripts" referrerpolicy="no-referrer"></iframe></div>
+    <div class="demo-frame" id="try-demo" aria-label="Interactive Meet the Girls assistant">
+      <div class="demo-loading" data-ccl-loading role="status">
+        <strong>Meet the Girls</strong>
+        <p>Loading the interactive assistant…</p>
+        <a href="/demos/copper-city/chat.html">Open the assistant directly ↗</a>
+      </div>
+      <div data-ccl-chat data-open="true" data-standalone="true"></div>
+    </div>
   </section>
   <section class="case-study" id="case-study" aria-labelledby="case-title">
     <p class="kicker">THE CASE STUDY</p>
